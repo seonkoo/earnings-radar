@@ -1,5 +1,30 @@
 [
   {
+    "time": "2026-12-02T05:51:58+08:00",
+    "status": "ok",
+    "stats": {
+      "indices": 6,
+      "industry": 30,
+      "concept": 30,
+      "stocks": 12,
+      "hist_ok": 19,
+      "hist_fail": 1,
+      "out": 15,
+      "outStocks": 8,
+      "etf": 898,
+      "etfAvail": true,
+      "overseas": 7,
+      "macro": "ok"
+    },
+    "earnings": {
+      "bull": 0,
+      "bear": 0,
+      "neutral": 0,
+      "total": 0
+    },
+    "file": "snapshots/2026-12-02-0551.json"
+  },
+  {
     "time": "2026-12-02T00:18:32+08:00",
     "status": "ok",
     "stats": {
@@ -2223,30 +2248,5 @@
       "total": 4
     },
     "file": "snapshots/2026-11-07-0419.json"
-  },
-  {
-    "time": "2026-11-06T22:46:08+08:00",
-    "status": "ok",
-    "stats": {
-      "indices": 6,
-      "industry": 30,
-      "concept": 27,
-      "stocks": 12,
-      "hist_ok": 20,
-      "hist_fail": 0,
-      "out": 15,
-      "outStocks": 8,
-      "etf": 1659,
-      "etfAvail": true,
-      "overseas": 7,
-      "macro": "ok"
-    },
-    "earnings": {
-      "bull": 0,
-      "bear": 0,
-      "neutral": 5,
-      "total": 5
-    },
-    "file": "snapshots/2026-11-06-2246.json"
   }
 ]
